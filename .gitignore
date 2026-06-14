@@ -1,0 +1,16 @@
+﻿# Visual Studio
+.vs/
+Debug/
+Release/
+*.user
+*.exe
+*.obj
+*.obj.enc
+*.pdb
+*.ilk
+*.idb
+*.recipe
+*.tlog/
+*.lastbuildstate
+*.log
+*.FileListAbsolute.txt
